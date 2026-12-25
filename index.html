@@ -154,6 +154,18 @@ h4,.sec.cast h4{font-size:15px}
 .ret p{font-size:13.5px}
 .fin h5{font-size:19px}
 }
+@media(min-width:561px){
+.sec{padding:clamp(20px,2.4vw,34px) 0}
+.sec .art img{width:100%;max-height:clamp(300px,31vw,440px);object-fit:contain}
+}
+h4,.sec.cast h4{font-size:clamp(22px,2.1vw,32px);letter-spacing:.05em;font-weight:300}
+.nm,.sec.cast .nm{font-size:clamp(15px,1.4vw,20px);font-weight:400;letter-spacing:.03em}
+.head .q{font-size:clamp(12.5px,1vw,14px);color:#c4bfb5;font-weight:300}
+@media(max-width:560px){
+h4,.sec.cast h4{font-size:20px}
+.nm,.sec.cast .nm{font-size:16px}
+.head .q{font-size:13px}
+}
 </style>
 </head>
 <body>
@@ -209,11 +221,11 @@ const S=[
 document.getElementById('app').innerHTML=S.map((s,k)=>`<section class="sec ${s.c||''}"><div class="head"><h3>Roles</h3><h4>${s.t}</h4><p class="q">${s.i}</p></div><div class="art"><img src="${AR[k]}" alt="${s.t}"></div><ul class="roles">${s.r.map((r,j)=>`<li><button class="rb" type="button" aria-expanded="false" aria-controls="p${k}-${j}"><span class="nm">${r[0]}</span><span class="pl" aria-hidden="true"></span><span class="n">${r[1]}</span></button><div class="pn" id="p${k}-${j}"><div><p>${r[2]}</p></div></div></li>`).join('')}</ul></section>`).join('');
 const C=[['ENHYPEN',[['Пак Сонхун'],['Ян Чонвон','Искатель золотой бабочки'],['Пак Джей','Страж Лунного Затмения']]],
 ['F1',[['Ландо Норрис','Эльф'],['Оскар Пиастри','Магический защитник']]],
-['ATEEZ',[['Чон Уён'],['Чхве Сан / Чон Юнхо','','ещё решаем']]],
+['ATEEZ',[['Чон Уён'],['Чхве Сан'],['Чон Юнхо']]],
 ['NCT',[['Ли Джено','Верховный дипломат'],['На Джемин','Посол фейри']]],
 ['RED VELVET',[['Кан Сыльги','Архивариус']]],
 ['AESPA',[['Ю Джимин']]],
-['ILLIT',[['Юна']]],
+['ILLIT',[['Но Юна']]],
 ['STRAY KIDS',[['Бан Чан','Посвящённый ведьмак']]],
 ['ACTORS',[['Маккена Грейс'],['Джозеф Зэйд'],['Ванпичит Нимитпапкпум','Целитель']]],
 ['BLOGGERS',[]]];
